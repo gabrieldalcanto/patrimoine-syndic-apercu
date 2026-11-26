@@ -313,6 +313,40 @@ ul{margin:0;padding-left:19px}
   .hero__actions .btn--creux{color:#fff;border-color:rgba(255,255,255,.85);background:rgba(10,10,46,.25)}
   .hero__actions .btn--creux:hover{background:#fff;color:var(--nuit)}
 }
+
+/* ── plans des agences ── */
+[hidden]{display:none !important}
+.carte{position:relative;margin:14px 0 12px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;
+  background:var(--doux);border:1px solid #E8E5DC}
+.carte iframe{display:block;width:100%;height:100%;border:0}
+.carte__ouvrir{position:absolute;inset:0;width:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:4px;background:none;border:0;padding:14px;
+  cursor:pointer;color:var(--nuit);font:inherit;transition:background .2s ease}
+.carte__ouvrir:hover{background:var(--or-pale)}
+.carte__ouvrir svg{width:28px;height:28px;fill:var(--or);margin-bottom:2px}
+.carte__titre{font-weight:600;font-size:15px}
+.carte__sous{font-size:12.5px;color:#5C5C66;text-align:center;line-height:1.35}
+
+/* ── bandeau de consentement ── */
+.cookies{position:fixed;left:0;right:0;bottom:0;z-index:80;background:#fff;
+  border-top:3px solid var(--or);box-shadow:0 -18px 40px -22px rgba(10,10,46,.4);
+  transform:translateY(102%);transition:transform .45s ease;
+  padding:20px var(--gut) calc(20px + env(safe-area-inset-bottom,0px));
+  max-height:92vh;overflow-y:auto}
+.cookies.is-open{transform:none}
+.cookies__in{max-width:var(--maxw);margin-inline:auto}
+.cookies h2{font-size:19px;color:var(--nuit);margin-bottom:9px;text-transform:none;letter-spacing:0}
+.cookies p{font-size:14.5px;line-height:1.55;color:var(--gris);max-width:78ch}
+.cookies__btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:16px;max-width:460px}
+.cookies__btns .btn{padding-inline:10px;font-size:15px}
+.cookies__detail{display:block;background:none;border:0;padding:12px 0 4px;color:var(--gris);
+  font:inherit;font-size:14.5px;text-decoration:underline;cursor:pointer}
+.ck{border-top:1px solid var(--trait);margin-top:12px;padding-top:14px;display:grid;gap:12px;max-width:620px}
+.ck__l{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.ck__l b{display:block;font-size:15px;color:var(--nuit)}
+.ck__l p{font-size:13.5px;margin:3px 0 0}
+.ck__l input{width:21px;height:21px;flex:none;margin-top:3px;accent-color:var(--or)}
+.ck__fixe{font-size:13px;color:var(--gris);flex:none;margin-top:3px;font-weight:600}
 </style>
 </head>
 <body>
@@ -714,7 +748,7 @@ ul{margin:0;padding-left:19px}
             <textarea id="msg" name="msg" rows="3"></textarea>
           </div>
           <button class="btn btn--nuit" type="submit">Envoyer ma demande</button>
-          <p class="form__mention">Les informations saisies servent uniquement à établir votre devis et à vous répondre.</p>
+          <p class="form__mention">Les informations saisies servent uniquement à établir votre devis et à vous répondre. <a href="confidentialite.html">Politique de confidentialité</a>.</p>
           <p class="form__etat" id="etatForm" role="status"></p>
         </form>
       </div>
@@ -733,6 +767,13 @@ ul{margin:0;padding-left:19px}
             <h3>Marseille</h3>
             <p>33, rue des Électriciens<br>13012 Marseille</p>
             <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <div class="carte" data-coord="43.3045560,5.4171544" data-nom="Marseille">
+              <button type="button" class="carte__ouvrir">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                <span class="carte__titre">Afficher la carte</span>
+                <span class="carte__sous">Google Maps · dépose un cookie Google</span>
+              </button>
+            </div>
             <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.3045560,5.4171544" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
           </div>
         </article>
@@ -743,6 +784,13 @@ ul{margin:0;padding-left:19px}
             <h3>Toulon</h3>
             <p>8, rue Peiresc<br>83000 Toulon</p>
             <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <div class="carte" data-coord="43.1267666,5.9286398" data-nom="Toulon">
+              <button type="button" class="carte__ouvrir">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                <span class="carte__titre">Afficher la carte</span>
+                <span class="carte__sous">Google Maps · dépose un cookie Google</span>
+              </button>
+            </div>
             <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.1267666,5.9286398" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
           </div>
         </article>
@@ -753,10 +801,19 @@ ul{margin:0;padding-left:19px}
             <h3>Septèmes-les-Vallons</h3>
             <p>Le Pré de l'Aube, chemin du Four à Chaux<br>13240 Septèmes-les-Vallons</p>
             <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <div class="carte" data-coord="43.4074077,5.3695954" data-nom="Septèmes-les-Vallons">
+              <button type="button" class="carte__ouvrir">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                <span class="carte__titre">Afficher la carte</span>
+                <span class="carte__sous">Google Maps · dépose un cookie Google</span>
+              </button>
+            </div>
             <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.4074077,5.3695954" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
           </div>
         </article>
       </div>
+
+      <p class="note">Plans fournis par Google Maps. Ils s'affichent dès que vous avez accepté les cookies ; sinon rien n'est envoyé à Google tant que vous ne cliquez pas. <a href="#cookies-gestion" data-cookies-reopen>Gérer mes choix</a> · <a href="confidentialite.html#plans">En savoir plus</a>.</p>
 
       <p style="margin-top:24px;font-size:16px;color:var(--gris)">Par courriel : <a href="mailto:agence@patrimoineetsyndic.fr" style="font-weight:600">agence@patrimoineetsyndic.fr</a></p>
     </div>
@@ -791,10 +848,10 @@ ul{margin:0;padding-left:19px}
       <div class="pied__col">
         <p class="sur">Informations légales</p>
         <nav aria-label="Pied de page, informations légales">
-          <a href="#mentions">Mentions légales</a>
-          <a href="#garanties">Garanties professionnelles</a>
-          <a href="#confidentialite">Politique de confidentialité</a>
-          <a href="#cookies">Gérer les cookies</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#garanties">Garanties professionnelles</a>
+          <a href="confidentialite.html">Politique de confidentialité</a>
+          <a href="#cookies-gestion" data-cookies-reopen>Gérer les cookies</a>
         </nav>
       </div>
     </div>
@@ -806,6 +863,39 @@ ul{margin:0;padding-left:19px}
   <a class="btn btn--or" href="#devis">Devis gratuit</a>
   <a class="btn btn--nuit" href="tel:+33970510507">Nous appeler</a>
 </div>
+
+<aside class="cookies" id="cookies" hidden aria-labelledby="ck-titre">
+  <div class="cookies__in">
+    <h2 id="ck-titre">Cookies et services tiers</h2>
+    <p>Avec votre accord, nous utilisons <b>Google&nbsp;Analytics</b> pour savoir combien de
+    personnes consultent le site et quelles pages les intéressent, et <b>Google&nbsp;Maps</b>
+    pour afficher les plans de nos trois agences. Ces deux services déposent des cookies et
+    transmettent votre adresse IP à Google (États-Unis). Aucune publicité, aucun profilage,
+    aucune revente de vos données. Si vous refusez, le site fonctionne normalement et les
+    plans restent consultables sur simple clic.</p>
+    <div class="cookies__btns">
+      <button type="button" class="btn btn--nuit" id="cookieAccept">Tout accepter</button>
+      <button type="button" class="btn btn--creux" id="cookieRefuse">Tout refuser</button>
+    </div>
+    <button type="button" class="cookies__detail" id="cookieDetailsToggle" aria-expanded="false" aria-controls="cookieDetails">Choix détaillés</button>
+    <div class="ck" id="cookieDetails" hidden>
+      <div class="ck__l">
+        <div><b>Fonctionnement du site</b><p>Mémorise uniquement votre choix ci-dessus. Indispensable, donc toujours actif.</p></div>
+        <span class="ck__fixe">Toujours actif</span>
+      </div>
+      <div class="ck__l">
+        <div><label for="ck_analytics"><b>Mesure d'audience</b></label><p>Google Analytics (Google LLC, États-Unis) — 2 cookies, 13 mois maximum.</p></div>
+        <input type="checkbox" id="ck_analytics">
+      </div>
+      <div class="ck__l">
+        <div><label for="ck_cartes"><b>Plans des agences</b></label><p>Google Maps (Google Ireland Limited) — affiche la carte de chaque agence. Cookies et durées définis par Google.</p></div>
+        <input type="checkbox" id="ck_cartes">
+      </div>
+      <button type="button" class="btn btn--or" id="cookieSave">Enregistrer mes choix</button>
+      <p class="form__mention"><a href="confidentialite.html#cookies">Détail de chaque cookie et de sa durée</a></p>
+    </div>
+  </div>
+</aside>
 
 <script>
 (function(){
@@ -952,29 +1042,139 @@ ul{margin:0;padding-left:19px}
     });
   })();
 
-  /* ── liens de démonstration ── */
+  /* ══ Consentement aux cookies ══════════════════════════════════
+     Règles appliquées (CNIL, délibération n° 2020-091) :
+     - aucun traceur n'est chargé avant acceptation ;
+     - refuser est aussi simple et aussi visible qu'accepter ;
+     - le choix est conservé 6 mois maximum, puis la question est reposée ;
+     - le consentement est retirable à tout moment via « Gérer les cookies ».
+     ============================================================== */
+  var CONFIG = {
+    /* Identifiant de mesure Google Analytics 4. Tant qu'il est entre
+       crochets, aucun script Google Analytics n'est chargé. */
+    GA_MEASUREMENT_ID : "[G-XXXXXXXXXX À COMPLÉTER]"
+  };
+  var CLE = 'ps_consent', SIX_MOIS = 1000 * 60 * 60 * 24 * 182;
+  function lireChoix(){
+    try {
+      var o = JSON.parse(localStorage.getItem(CLE) || 'null');
+      if (!o || typeof o.date !== 'number') return null;
+      if (Date.now() - o.date > SIX_MOIS){ localStorage.removeItem(CLE); return null; }
+      return o;
+    } catch(e){ return null; }
+  }
+
   (function(){
-    var mots = {
-      '#mentions': 'Les mentions légales sont une page à part sur le site en ligne.',
-      '#garanties': 'Les garanties professionnelles sont une page à part sur le site en ligne.',
-      '#confidentialite': 'La politique de confidentialité est une page à part sur le site en ligne.',
-      '#cookies': 'Le panneau de gestion des cookies s’ouvrira ici sur le site en ligne.'
-    };
-    document.addEventListener('click', function(e){
-      var a = e.target.closest('a[href^="#"]');
-      if (!a) return;
-      var m = mots[a.getAttribute('href')];
-      if (!m) return;
-      e.preventDefault();
-      var bulle = document.createElement('p');
-      bulle.textContent = m;
-      bulle.setAttribute('role', 'status');
-      bulle.style.cssText = 'position:fixed;left:50%;bottom:88px;transform:translateX(-50%);' +
-        'max-width:min(92vw,420px);margin:0;background:#0A0A2E;color:#fff;padding:13px 18px;' +
-        'border-radius:12px;font-size:14.5px;line-height:1.45;z-index:60;' +
-        'box-shadow:0 18px 44px -16px rgba(10,10,46,.6)';
-      document.body.appendChild(bulle);
-      setTimeout(function(){ bulle.remove(); }, 3600);
+    var bar = document.getElementById('cookies');
+    if (!bar) return;
+    var details = document.getElementById('cookieDetails');
+    var bascule = document.getElementById('cookieDetailsToggle');
+    var boxAna  = document.getElementById('ck_analytics');
+    var boxCar  = document.getElementById('ck_cartes');
+
+    function ecrire(a, c){
+      try { localStorage.setItem(CLE, JSON.stringify({analytics:!!a, cartes:!!c, date:Date.now()})); } catch(e){}
+    }
+    var gaCharge = false;
+    function chargerAnalytics(){
+      if (gaCharge) return;
+      if (!CONFIG.GA_MEASUREMENT_ID || CONFIG.GA_MEASUREMENT_ID.charAt(0) === '[') return;
+      gaCharge = true;
+      var sc = document.createElement('script');
+      sc.async = true;
+      sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(CONFIG.GA_MEASUREMENT_ID);
+      document.head.appendChild(sc);
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ window.dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', CONFIG.GA_MEASUREMENT_ID, {
+        anonymize_ip:true, allow_google_signals:false, allow_ad_personalization_signals:false
+      });
+    }
+    function ouvrir(){
+      bar.hidden = false;
+      requestAnimationFrame(function(){ bar.classList.add('is-open'); });
+    }
+    function fermer(){
+      bar.classList.remove('is-open');
+      setTimeout(function(){ bar.hidden = true; }, 500);
+    }
+    function appliquer(a, c){
+      ecrire(a, c);
+      if (a) chargerAnalytics();
+      document.dispatchEvent(new CustomEvent('ps:consent', {detail:{analytics:!!a, cartes:!!c}}));
+      fermer();
+    }
+
+    var choix = lireChoix();
+    if (!choix) setTimeout(ouvrir, 700);
+    else {
+      if (choix.analytics){ chargerAnalytics(); boxAna.checked = true; }
+      if (choix.cartes) boxCar.checked = true;
+    }
+
+    document.getElementById('cookieAccept').addEventListener('click', function(){
+      boxAna.checked = true; boxCar.checked = true; appliquer(true, true);
+    });
+    document.getElementById('cookieRefuse').addEventListener('click', function(){
+      boxAna.checked = false; boxCar.checked = false; appliquer(false, false);
+    });
+    document.getElementById('cookieSave').addEventListener('click', function(){
+      appliquer(boxAna.checked, boxCar.checked);
+    });
+    bascule.addEventListener('click', function(){
+      var ouvert = details.hidden;
+      details.hidden = !ouvert;
+      bascule.setAttribute('aria-expanded', String(ouvert));
+      bascule.textContent = ouvert ? 'Masquer les choix détaillés' : 'Choix détaillés';
+    });
+
+    function rouvrir(){
+      var c = lireChoix();
+      boxAna.checked = !!(c && c.analytics);
+      boxCar.checked = !!(c && c.cartes);
+      details.hidden = false;
+      bascule.setAttribute('aria-expanded', 'true');
+      bascule.textContent = 'Masquer les choix détaillés';
+      ouvrir();
+    }
+    [].slice.call(document.querySelectorAll('[data-cookies-reopen]')).forEach(function(el){
+      el.addEventListener('click', function(e){ e.preventDefault(); rouvrir(); });
+    });
+    if (location.hash === '#cookies-gestion') setTimeout(rouvrir, 300);
+  })();
+
+  /* ── Plans Google Maps ──
+     Cookies acceptés : les plans s'affichent tout seuls.
+     Cookies refusés : rien n'est envoyé à Google ; un clic sur le cadre
+     charge la carte pour cette visite uniquement. */
+  (function(){
+    var cartes = [].slice.call(document.querySelectorAll('.carte'));
+    if (!cartes.length) return;
+    function charger(carte){
+      if (carte.querySelector('iframe')) return;
+      var nom = carte.getAttribute('data-nom') || '';
+      var f = document.createElement('iframe');
+      f.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(carte.getAttribute('data-coord')) +
+              '&z=16&hl=fr&output=embed';
+      f.title = 'Carte Google Maps de l\u2019agence de ' + nom;
+      f.loading = 'lazy';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.setAttribute('allowfullscreen', '');
+      carte.innerHTML = '';
+      carte.appendChild(f);
+    }
+    cartes.forEach(function(carte){
+      var btn = carte.querySelector('.carte__ouvrir');
+      if (!btn) return;
+      btn.setAttribute('aria-label', 'Afficher la carte Google Maps de l\u2019agence de ' + (carte.getAttribute('data-nom') || ''));
+      btn.addEventListener('click', function(){ charger(carte); });
+    });
+    var c = lireChoix();
+    if (c && c.cartes) cartes.forEach(charger);
+    document.addEventListener('ps:consent', function(e){
+      if (e.detail && e.detail.cartes) cartes.forEach(charger);
     });
   })();
 
