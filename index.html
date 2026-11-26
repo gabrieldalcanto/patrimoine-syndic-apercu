@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Patrimoine &amp; Syndic</title>
+<meta name="description" content="Syndic de copropriété indépendant à Marseille, Toulon et Septèmes-les-Vallons. Devis gratuit sous 48 heures.">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAASFBMVEWbYQCfYgCgYgB9eAAJByBxMAD/AAD/fwD//wCgYwD/oQAAAH8AAAAAABoAABgAABkAABkAABgAABgAABmhYwCoVQChYwChYwAoKUZ2AAAAGHRSTlMaqFADBwQBAgLDCQIA+DFuj1CvzYwFbTLch0y5AAACeUlEQVR42u2V3XLjIAyFZWyn3S4gQP55/zfdc8BNm+SmN7szOyOmEwuQ9elISirxLy9xgAMc4AAHOMABDnCAAxzgAAc44D8CZKzHo1qffPLzwVL1eier5tegWWNLnwArpZVlbHR86pN/LU8HLaXUoQojlRdASfkL0PhCZdpZrSKd+qmCmzhyXaAi38Xl1PBHK6WcLfUrVqJfZ80AUHVmqh2grSl0qGk1WAqD2walOMy1ZONz4RmDmbWhICXtCbMkXY0tlY8E7JBXxQAzw2ulLS0usLQqVBskNRq51VKNhVKUklY0BqY0RoMj5FCUoTCVgjqAe+QrqZSSEXnJfMT2Gz1QpFfILBndgSJ2IbNZWIyvycrQUEtiwZVhC5IuydiaTB+99yBSOLIlYKEC/QRo71AZgN59HCMGkuSLVlggppyghgDUhUNALfQoTaznYVUNJdJKgDISmS2iK61egLHTPkQ25siSwcp4lgtQ9d6DRq8mY8aRHnLDAOQxD/Oe47xU6uJJzCN37tY9FjPNjeMJq2cCCDoWkQ2OGkYBHe1u7y/f5Lf5x1/Sfb/G3sbQRvmI8Z0GP3D58fH9p2L9+naLnCGEY5u26WVtxxECPO7uy6pWhrEdk8R1naewzbJJnI7p/K6gxz2OjetgnBBOLLnWKWfnXh4bHHB3+5YhDsMme/wl0xF+BZmExOt2FxkB5We/f3LpJGS5AMx4CjcCNsgHYPsCiOz3l+d9Xdcda8Z6v12LmxmHvJsfSGM3o0SbHGeULRyCcp2ow0O6tzeEvP24x7f5bX8YiRs6egakxwZjt/Lp/9Ec4AAHOMABDnCAAxzgAAc4wAEO+IeAP3yas2ZUGJ/1AAAAAElFTkSuQmCC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --nuit:#0A0A2E; --nuit-2:#15144A; --or:#C8901A; --or-clair:#EBBB4E;
+  --or-fonce:#8A6210; --or-pale:#FAF1DB; --doux:#FAF8F2; --trait:#ECEAE2;
+  --encre:#262626; --gris:#4A4A52; --blanc:#FFFFFF;
+  --gut:15px; --maxw:1320px; --head:80px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:var(--encre);background:var(--blanc);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%}
+a{color:var(--or-fonce)}
+h1,h2,h3{margin:0;font-weight:800;text-transform:uppercase;line-height:1.14;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding-left:19px}
+.enveloppe{max-width:var(--maxw);margin:0 auto;padding-inline:var(--gut)}
+.sur{font-weight:600;text-transform:uppercase;font-size:14px;letter-spacing:.02em;margin:0}
+.cond{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.saut{position:absolute;left:-999px;top:0;background:var(--nuit);color:#fff;padding:12px 18px;border-radius:8px;z-index:100}
+.saut:focus{left:12px;top:12px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:4px}
+
+/* ── boutons ── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:50px;padding:14px 26px;border-radius:12px;border:2px solid transparent;
+  font:inherit;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer;
+  transition:transform .15s ease,background .2s ease,color .2s ease}
+.btn:active{transform:translateY(1px)}
+.btn--or{background:var(--or);color:var(--nuit)}
+.btn--or:hover{background:var(--or-clair)}
+.btn--nuit{background:var(--nuit);color:#fff}
+.btn--nuit:hover{background:var(--nuit-2)}
+.btn--creux{background:transparent;color:var(--nuit);border-color:var(--nuit)}
+.btn--creux:hover{background:var(--nuit);color:#fff}
+.btn--pilule{border-radius:999px;background:#fff;color:var(--nuit);min-height:46px;padding:12px 24px}
+.btn--pilule:hover{background:var(--or-pale)}
+
+/* ── en-tête ── */
+.tete{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--trait)}
+.tete__in{display:flex;align-items:center;gap:10px;min-height:var(--head);padding-block:9px}
+.tete__logo{display:block;line-height:0;flex:0 1 auto;min-width:0}
+.tete__logo img{width:clamp(168px,50vw,220px);height:auto;display:block}
+.tete__nav{display:none}
+.tete__fin{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.copro-mini{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;
+  flex:none;border-radius:11px;background:var(--or);color:var(--nuit);text-decoration:none}
+.copro-mini:hover{background:var(--or-clair)}
+.copro-mini svg{width:20px;height:20px;flex:none}
+.copro-mini span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.copro-long{display:none}
+.burger{width:44px;height:44px;flex:none;display:grid;align-content:center;justify-content:center;
+  gap:6px;background:none;border:0;padding:0;cursor:pointer}
+.burger span{display:block;width:24px;height:2.5px;border-radius:2px;background:var(--nuit);
+  transition:transform .26s ease,opacity .18s ease}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+
+.tiroir{display:none;border-top:1px solid var(--trait);background:#fff}
+.tiroir.ouvert{display:block}
+.tiroir a{display:block;padding:15px var(--gut);color:var(--encre);text-decoration:none;
+  font-size:17px;font-weight:500;border-bottom:1px solid var(--trait)}
+.tiroir a:hover{background:var(--doux);color:var(--nuit)}
+
+/* ── hero — géométrie relevée dans le code de reneweuropegroup.eu ──
+   Le visuel est un carré de 70 % de la colonne, agrandi par transformation,
+   remonté, et coupé par le haut du hero (overflow:hidden).
+   Le halo est le même cercle, agrandi de 30 % et tourné de 65°. */
+.hero{position:relative;overflow:hidden;padding:0}
+.hero__in{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:center;
+  max-width:1320px;margin:0 auto;padding:40px 15px}
+.hero__media{order:1;position:relative;justify-self:end;width:70%;aspect-ratio:1/1;
+  top:-48px;transform:scale(1.47,1.37)}
+.visuel{position:absolute;inset:0}
+.visuel__halo{position:absolute;inset:0;border-radius:9999px;pointer-events:none;
+  transform:rotate(65deg) scale(1.30);
+  background:linear-gradient(270deg,rgba(255,255,255,0) 30%,rgba(45,21,130,.12) 83.82%)}
+.visuel__rond{position:absolute;inset:0;z-index:1;border-radius:9999px;overflow:hidden;background:#2A2552}
+/* le dessin compense l'étirement inégal du conteneur pour ne pas être déformé */
+.visuel__rond svg{transform:scaleY(1.0730)}
+.hero__texte{order:2;margin-top:20px;min-width:0}
+.hero__texte .sur{color:var(--nuit);font-size:18px;line-height:28px;padding-bottom:16px;margin:0}
+.hero h1{font-size:48px;line-height:48px;color:var(--nuit);margin-bottom:24px;letter-spacing:0}
+.hero h1 .leger{font-weight:400}
+.hero__chapeau{font-size:20px;line-height:32px;color:var(--gris);margin:0 0 32px}
+.hero__actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.hero__actions .btn{width:auto;min-height:60px;padding:14px 24px;line-height:28px;font-size:16px;border-radius:12px}
+
+.visuel__rond svg{width:100%;height:100%;display:block}
+.visuel__rond svg *{pointer-events:none}
+.visuel__rond svg .win{pointer-events:auto}
+.win{fill:#3C4A63;transition:fill .35s ease;cursor:pointer}
+.win.lit{fill:url(#gLit);filter:url(#glow)}
+.mullion{stroke:rgba(20,24,40,.45);stroke-width:1.4;fill:none;pointer-events:none}
+
+/* ── bande de chiffres ── */
+.bande{background:var(--doux);padding:4px 0}
+.chiffres{display:flex;flex-direction:column}
+.chiffre{padding:18px 0;display:flex;align-items:baseline;gap:16px;
+  border-bottom:1px solid #EAE5D8;margin:0}
+.chiffre:last-child{border-bottom:0}
+.chiffre b{font-weight:800;font-size:32px;line-height:1;color:var(--or);min-width:74px}
+.chiffre span{font-size:15px;font-weight:500;line-height:1.45;color:var(--nuit)}
+
+/* ── sections ── */
+.sec{padding:52px 0}
+.sec--doux{background:var(--doux)}
+.sec--or{background:var(--nuit)}
+.sec.sec--or h2{color:#fff}
+.sec--or .devis__mot p{color:#D6D4E4!important}
+.sec--or .form .btn{background:var(--or);color:var(--nuit)}
+.sec--or .form .btn:hover{background:var(--or-clair)}
+.sec h2{font-size:clamp(26px,6.6vw,32px);color:var(--nuit);margin-bottom:12px}
+.sec__chapeau{font-size:17px;line-height:1.6;color:var(--gris);margin-bottom:26px;max-width:58ch}
+
+/* ── cartes métiers ── */
+.metiers{display:flex;flex-direction:column;gap:14px}
+.metier{border-radius:12px;padding:30px 24px;display:flex;flex-direction:column;gap:14px}
+.metier h3{font-size:23px}
+.metier p{font-size:15px;line-height:1.62}
+.metier ul{font-size:14px;line-height:1.8}
+.metier--nuit{background:var(--nuit);color:#fff}
+.metier--nuit .sur{color:var(--or-clair)}
+.metier--or{background:var(--or);color:var(--nuit)}
+.metier--or .sur{color:#5E440C}
+.metier--pale{background:var(--or-pale);color:var(--nuit)}
+.metier--pale .sur{color:var(--or-fonce)}
+.metier .btn{margin-top:auto}
+
+/* ── engagements ── */
+.engagements{display:flex;flex-direction:column;gap:10px;counter-reset:eng}
+.engagement{background:#fff;border-radius:12px;padding:20px 20px 20px 18px;
+  display:flex;align-items:flex-start;gap:16px;border:1px solid #EFEADC}
+.engagement::before{counter-increment:eng;content:counter(eng) ".";
+  flex:none;font-weight:800;font-size:27px;line-height:1;color:var(--or);
+  min-width:42px;padding-top:2px;letter-spacing:-.02em}
+.engagement p{font-size:15px;line-height:1.6;margin:0}
+.engagement b{color:var(--nuit)}
+.note{margin-top:16px;font-size:14px;color:#5C5C66}
+
+/* ── valeurs ── */
+.valeurs{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.valeur{background:var(--doux);border-radius:12px;padding:22px 20px}
+.valeur h3{font-size:18px;color:var(--nuit);margin-bottom:8px}
+.valeur p{font-size:15px;line-height:1.6;color:var(--gris)}
+.agence__texte p{font-size:16px;line-height:1.64;color:var(--gris)}
+.agence__texte p + p{margin-top:13px}
+
+/* ── formulaire ── */
+.form{background:#fff;border-radius:12px;padding:26px 20px;display:grid;gap:15px;margin-top:24px}
+.champ{display:flex;flex-direction:column;gap:6px;min-width:0}
+.champ label{font-size:14px;font-weight:600;color:var(--nuit)}
+.champ input,.champ select,.champ textarea{width:100%;min-width:0;max-width:100%;
+  min-height:48px;border-radius:10px;
+  border:1.5px solid #DCD8CC;padding:0 14px;font:inherit;font-size:16px;color:var(--encre);background:#fff}
+.champ textarea{padding:12px 14px;min-height:88px;resize:vertical}
+.champ input:focus,.champ select:focus,.champ textarea:focus{border-color:var(--nuit);outline:none;
+  box-shadow:0 0 0 3px rgba(10,10,46,.12)}
+.form .btn{width:100%}
+.form__mention{font-size:13px;line-height:1.5;color:#5C5C66}
+.form__etat{display:none;font-size:15px;line-height:1.5;padding:13px 15px;border-radius:10px;
+  background:var(--or-pale);color:var(--nuit)}
+.form__etat.vu{display:block}
+
+/* ── agences ── */
+.agences{display:flex;flex-direction:column;gap:14px}
+.agence-c{border:1.5px solid #E8E5DC;border-radius:12px;overflow:hidden}
+.agence-c__barre{height:9px;background:var(--nuit)}
+.agence-c:nth-child(2) .agence-c__barre{background:var(--or)}
+.agence-c__corps{padding:24px 20px}
+.agence-c h3{font-size:20px;color:var(--nuit);margin-bottom:10px}
+.agence-c p{font-size:15px;line-height:1.6;color:var(--gris);margin-bottom:10px}
+.agence-c a{font-weight:600;text-decoration:none}
+.agence-c a:hover{text-decoration:underline}
+
+/* ── pied ── */
+.pied{background:var(--nuit);color:#fff;padding:40px 0 30px}
+.pied img{width:210px;height:auto;display:block;margin-bottom:16px}
+.pied__intro{font-size:15px;line-height:1.62;color:#C6C4D6;margin-bottom:26px;max-width:38ch}
+.pied__col + .pied__col{margin-top:24px}
+.pied .sur{font-size:13px;color:var(--or-clair);margin-bottom:12px}
+.pied nav{display:flex;flex-direction:column;gap:10px}
+.pied nav a{color:#fff;text-decoration:none;font-size:16px}
+.pied nav a:hover{color:var(--or-clair)}
+.pied__bas{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);
+  font-size:14px;color:#C6C4D6}
+
+/* ── barre collante mobile ── */
+.dock{position:fixed;left:var(--gut);right:var(--gut);z-index:35;
+  bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;padding:7px;
+  background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border:1px solid var(--trait);border-radius:16px;box-shadow:0 18px 40px -18px rgba(10,10,46,.45);
+  transform:translateY(190%);transition:transform .3s ease}
+.dock.vu{transform:translateY(0)}
+.dock .btn{flex:1 1 0;min-width:0;min-height:46px;padding-inline:10px;font-size:14.5px;border-radius:11px}
+
+/* ══════════ tablette ══════════ */
+@media(min-width:768px){
+  :root{--gut:28px;--head:80px}
+  .sec{padding:72px 0}
+  .sec h2{font-size:clamp(30px,4vw,42px)}
+  .bande{padding:14px 0}
+  .chiffres{flex-direction:row;flex-wrap:wrap}
+  .chiffre{flex:1 1 200px;flex-direction:column;align-items:flex-start;gap:9px;
+    padding:26px 24px;border-bottom:0;border-left:1px solid #EAE5D8}
+  .chiffre:first-child{border-left:0;padding-left:0}
+  .chiffre b{font-size:42px}
+  .metiers,.agences{flex-direction:row}
+  .metier,.agence-c{flex:1 1 0;min-width:0}
+  .engagements{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .engagement{padding:24px 24px 24px 20px}
+  .engagement::before{font-size:32px;min-width:48px}
+  .valeurs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .form{grid-template-columns:repeat(2,minmax(0,1fr));padding:32px 30px}
+  .champ--large{grid-column:1/-1}
+  .form .btn,.form__mention,.form__etat{grid-column:1/-1}
+  .pied__grille{display:flex;flex-wrap:wrap;gap:40px}
+  .pied__col{flex:1 1 180px}
+  .pied__col + .pied__col{margin-top:0}
+  .pied__col--ident{flex:1 1 280px}
+  .dock{display:none}
+}
+
+/* ══════════ bureau ══════════ */
+@media(min-width:1024px){
+  :root{--gut:28px;--head:96px}
+  .tete__logo img{width:260px}
+  .tete__nav{display:flex;gap:26px;margin-left:34px;font-size:16px;font-weight:500}
+  .tete__nav a{color:var(--encre);text-decoration:none;padding-block:6px;
+    border-bottom:2px solid transparent}
+  .tete__nav a:hover,.tete__nav a.actif{color:var(--nuit);border-bottom-color:var(--or)}
+  .burger{display:none}
+  .tiroir{display:none!important}
+  .copro-mini{display:none}
+  .copro-long{display:inline-flex;min-height:46px;padding:12px 22px;border-radius:12px;
+    background:var(--or);color:var(--nuit);text-decoration:none;font-size:16px;font-weight:600}
+  .copro-long:hover{background:var(--or-clair)}
+
+  .engagements{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .valeurs{gap:16px}
+  .agence__in{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
+  .agence__texte{flex:1 1 420px;min-width:0}
+  .agence__cotes{flex:1 1 400px;min-width:0}
+  .valeurs{margin-top:0}
+  .devis__in{display:flex;flex-wrap:wrap;gap:50px;align-items:flex-start}
+  .devis__mot{flex:1 1 340px;min-width:0}
+  .devis__form{flex:1 1 460px;min-width:0}
+  .form{margin-top:0}
+}
+
+/* hero — paliers relevés chez Renew */
+@media(min-width:768px){
+  .hero__media{top:-224px;transform:scale(1.27,1.17)}
+  /* à ce palier le cercle est masqué sur 38 % de sa hauteur : on descend le dessin */
+  .visuel__rond svg{overflow:visible;transform:translateY(12%) scale(.8,.868)}
+  .hero__texte{margin-top:-192px}
+  .hero__actions{flex-direction:row;flex-wrap:wrap}
+}
+@media(min-width:1024px){
+  .hero__in{grid-template-columns:repeat(12,minmax(0,1fr));padding:40px 28px}
+  .hero__texte{order:1;grid-column:span 6;margin-top:-48px;margin-right:32px}
+  .hero__media{order:2;grid-column:span 6;width:100%;align-self:start;top:-128px;right:-96px;transform:scale(1.30)}
+  .visuel__rond svg{overflow:hidden;transform:none}
+  .visuel__halo{transform:rotate(10deg) scale(1.25);
+    background:linear-gradient(360deg,rgba(255,255,255,0) 1.85%,rgba(45,21,130,.12) 40%)}
+  .hero h1{font-size:60px;line-height:60px}
+  .hero__actions{gap:16px}
+}
+@media(min-width:1280px){ .hero__texte{margin-top:-96px} }
+@media(min-width:1400px){ .hero__media{transform:scale(1.40)} }
+
+/* ══════════ hero mobile : l'immeuble en fond, voile nuit, bas en arc ══════════
+   Sous 768 px le visuel n'est plus un cercle à côté du texte : il remplit le bloc,
+   sous un voile bleu nuit assez léger pour laisser voir la façade.
+   Le bloc est découpé en bas par un grand arc ; un second arc, plus large et en
+   dégradé, dépasse derrière lui et fait la transition vers la bande de chiffres. */
+@media(max-width:767.98px){
+  .hero{padding:0 0 44px;background:#fff}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+    clip-path:ellipse(135% 100% at 58% 0);
+    background:linear-gradient(200deg,rgba(45,21,130,.20) 0%,rgba(45,21,130,.12) 55%,rgba(45,21,130,.03) 100%)}
+  .hero__in{position:relative;display:block;padding:54px 20px 128px;
+    clip-path:ellipse(130% 100% at 64% 0);background:#1C1743}
+  .hero__media{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;justify-self:stretch;transform:none}
+  .visuel__halo{display:none}
+  .visuel__rond{border-radius:0}
+  /* l'immeuble est recentré dans le bloc */
+  .visuel__rond svg{overflow:visible;transform:translateX(15%)}
+  .visuel::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:linear-gradient(180deg,rgba(10,10,46,.74) 0%,rgba(10,10,46,.60) 45%,rgba(10,10,46,.66) 100%)}
+  .hero__texte{position:relative;z-index:3;margin:0}
+  .hero__texte .sur{color:var(--or-clair);font-size:14px;line-height:22px;padding-bottom:14px}
+  .hero h1{color:#fff;font-size:clamp(32px,9.6vw,40px);line-height:1.08;margin-bottom:20px;
+    text-shadow:0 2px 18px rgba(10,10,46,.55)}
+  .hero__chapeau{color:#ECEAF6;font-size:17px;line-height:1.6;margin-bottom:28px;
+    text-shadow:0 1px 12px rgba(10,10,46,.6)}
+  .hero__actions .btn{min-height:54px}
+  .hero__actions .btn--creux{color:#fff;border-color:rgba(255,255,255,.85);background:rgba(10,10,46,.25)}
+  .hero__actions .btn--creux:hover{background:#fff;color:var(--nuit)}
+}
+</style>
+</head>
+<body>
+
+<a class="saut" href="#principal">Aller au contenu principal</a>
+
+<header class="tete">
+  <div class="enveloppe tete__in">
+    <a class="tete__logo" href="#haut"><img src="data:image/png;base64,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" alt="Patrimoine &amp; Syndic, by D&amp;D"></a>
+
+    <nav class="tete__nav" aria-label="Navigation principale">
+      <a href="#metiers">Nos métiers</a>
+      <a href="#engagements">Nos engagements</a>
+      <a href="#agence">L'agence</a>
+      <a href="#agences">Nous joindre</a>
+    </nav>
+
+    <div class="tete__fin">
+      <a class="copro-mini" href="https://extranet2.ics.fr/V5/connexion-elyott.html" target="_blank" rel="noopener noreferrer" title="Espace copropriétaire">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-6h4v6"></path></svg>
+        <span>Espace copropriétaire</span>
+      </a>
+      <a class="copro-long" href="https://extranet2.ics.fr/V5/connexion-elyott.html" target="_blank" rel="noopener noreferrer">Espace copropriétaire</a>
+      <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="tiroir" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="tiroir" id="tiroir" aria-label="Menu">
+    <a href="#metiers">Nos métiers</a>
+    <a href="#engagements">Nos engagements</a>
+    <a href="#agence">L'agence</a>
+    <a href="#devis">Demander un devis</a>
+    <a href="#agences">Nous joindre</a>
+  </nav>
+</header>
+
+<main id="principal">
+
+  <!-- ─────────── hero ─────────── -->
+  <section class="hero" id="haut">
+    <div class="enveloppe hero__in">
+
+      <div class="hero__media">
+        <div class="visuel">
+          <div class="visuel__halo" aria-hidden="true"></div>
+          <div class="visuel__rond"><svg class="bldg" viewBox="-183 -268 1150 1150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"
+         role="img" aria-label="Illustration d'une façade d'immeuble haussmannien en soirée, plusieurs fenêtres éclairées.">
+      <defs>
+        <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#1C1743"/>
+          <stop offset="34%"  stop-color="#4A3F70"/>
+          <stop offset="62%"  stop-color="#9A6E78"/>
+          <stop offset="82%"  stop-color="#D89A72"/>
+          <stop offset="100%" stop-color="#F0C795"/>
+        </linearGradient>
+        <linearGradient id="gStone" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#EFE7D8"/>
+          <stop offset="55%"  stop-color="#E4DAC7"/>
+          <stop offset="100%" stop-color="#D6CAB3"/>
+        </linearGradient>
+        <linearGradient id="gStoneG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#DCD0BA"/>
+          <stop offset="100%" stop-color="#C9BBA1"/>
+        </linearGradient>
+        <linearGradient id="gRoof" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#4C4E63"/>
+          <stop offset="100%" stop-color="#6E7188"/>
+        </linearGradient>
+        <linearGradient id="gLit" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#F9E7BC"/>
+          <stop offset="100%" stop-color="#D19A22"/>
+        </linearGradient>
+        <linearGradient id="gDoor" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#4A3324"/>
+          <stop offset="100%" stop-color="#33231A"/>
+        </linearGradient>
+        <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+          <feGaussianBlur stdDeviation="7" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="14"/>
+        </filter>
+      </defs>
+
+      <!-- Ciel -->
+      <rect x="-400" y="-400" width="1600" height="1500" fill="url(#gSky)"/>
+      <circle cx="492" cy="96" r="15" fill="#FFF3DA" opacity=".9"/>
+      <circle cx="492" cy="96" r="34" fill="#FFF3DA" opacity=".12" filter="url(#soft)"/>
+      <circle cx="118" cy="62" r="1.6" fill="#fff" opacity=".7"/>
+      <circle cx="196" cy="34" r="1.2" fill="#fff" opacity=".55"/>
+      <circle cx="376" cy="50" r="1.4" fill="#fff" opacity=".6"/>
+      <!-- nuages -->
+      <ellipse cx="150" cy="200" rx="130" ry="20" fill="#E9AE8C" opacity=".18" filter="url(#soft)"/>
+      <ellipse cx="470" cy="250" rx="150" ry="18" fill="#F0C795" opacity=".16" filter="url(#soft)"/>
+
+      <!-- Immeubles voisins, en retrait -->
+      <rect x="-400" y="250" width="446" height="530" fill="#3E3757" opacity=".55"/>
+      <rect x="-110" y="318" width="34" height="520" fill="#342E4E" opacity=".6"/>
+      <rect x="554" y="228" width="650" height="552" fill="#3E3757" opacity=".55"/>
+      <rect x="690" y="296" width="34" height="520" fill="#342E4E" opacity=".6"/>
+      <rect x="10" y="300" width="12" height="16" fill="#D19A22" opacity=".35"/>
+      <rect x="10" y="392" width="12" height="16" fill="#D19A22" opacity=".22"/>
+      <rect x="574" y="300" width="12" height="16" fill="#D19A22" opacity=".3"/>
+      <rect x="574" y="420" width="12" height="16" fill="#D19A22" opacity=".18"/>
+
+      <!-- Cheminées -->
+      <g fill="#8C7F72">
+        <rect x="102" y="42" width="28" height="36" rx="2"/>
+        <rect x="98"  y="36" width="36" height="8"  rx="2" fill="#7A6E62"/>
+        <rect x="452" y="48" width="24" height="30" rx="2"/>
+        <rect x="448" y="42" width="32" height="8"  rx="2" fill="#7A6E62"/>
+      </g>
+      <g fill="#5F554B">
+        <rect x="107" y="30" width="7" height="9" rx="2"/>
+        <rect x="118" y="30" width="7" height="9" rx="2"/>
+        <rect x="457" y="36" width="7" height="8" rx="2"/>
+        <rect x="466" y="36" width="7" height="8" rx="2"/>
+      </g>
+
+      <!-- Toit mansardé en zinc -->
+      <path d="M44 154 L556 154 L516 78 L84 78 Z" fill="url(#gRoof)"/>
+      <path d="M84 78 L516 78 L512 70 L88 70 Z" fill="#3F4155"/>
+      <!-- joints de zinc -->
+      <g stroke="#5C5F76" stroke-width="1.2" opacity=".6">
+        <line x1="130" y1="154" x2="150" y2="78"/>
+        <line x1="216" y1="154" x2="226" y2="78"/>
+        <line x1="300" y1="154" x2="300" y2="78"/>
+        <line x1="384" y1="154" x2="374" y2="78"/>
+        <line x1="470" y1="154" x2="450" y2="78"/>
+      </g>
+
+      <!-- Corniche -->
+      <rect x="30" y="150" width="540" height="9"  rx="2" fill="#F0E8D9"/>
+      <rect x="36" y="159" width="528" height="13" rx="1" fill="url(#gStoneG)"/>
+      <rect x="36" y="172" width="528" height="4"  fill="#BFAF95" opacity=".7"/>
+
+      <!-- Corps de la façade -->
+      <rect x="46" y="176" width="508" height="568" fill="url(#gStone)"/>
+      <!-- chaînages d'angle -->
+      <rect x="46"  y="176" width="20" height="568" fill="#DACFB9" opacity=".8"/>
+      <rect x="534" y="176" width="20" height="568" fill="#CDC1A9" opacity=".8"/>
+      <g stroke="#C7B99F" stroke-width="1" opacity=".55">
+        <line x1="46" y1="216" x2="66" y2="216"/><line x1="46" y1="256" x2="66" y2="256"/>
+        <line x1="46" y1="296" x2="66" y2="296"/><line x1="46" y1="336" x2="66" y2="336"/>
+        <line x1="46" y1="376" x2="66" y2="376"/><line x1="46" y1="416" x2="66" y2="416"/>
+        <line x1="46" y1="456" x2="66" y2="456"/><line x1="46" y1="496" x2="66" y2="496"/>
+        <line x1="46" y1="536" x2="66" y2="536"/><line x1="46" y1="576" x2="66" y2="576"/>
+        <line x1="534" y1="216" x2="554" y2="216"/><line x1="534" y1="256" x2="554" y2="256"/>
+        <line x1="534" y1="296" x2="554" y2="296"/><line x1="534" y1="336" x2="554" y2="336"/>
+        <line x1="534" y1="376" x2="554" y2="376"/><line x1="534" y1="416" x2="554" y2="416"/>
+        <line x1="534" y1="456" x2="554" y2="456"/><line x1="534" y1="496" x2="554" y2="496"/>
+        <line x1="534" y1="536" x2="554" y2="536"/><line x1="534" y1="576" x2="554" y2="576"/>
+      </g>
+
+      <!-- Bandeaux d'étage -->
+      <g>
+        <rect x="46" y="286" width="508" height="6" fill="#CFC2A9" opacity=".75"/>
+        <rect x="46" y="396" width="508" height="6" fill="#CFC2A9" opacity=".75"/>
+        <rect x="46" y="506" width="508" height="6" fill="#CFC2A9" opacity=".75"/>
+        <rect x="46" y="616" width="508" height="7" fill="#C4B69C" opacity=".85"/>
+      </g>
+
+      <!-- Balcon filant de l'étage noble -->
+      <rect x="52" y="378" width="496" height="7" rx="2" fill="#E6DDCB"/>
+      <rect x="52" y="385" width="496" height="4" fill="#BFAF95" opacity=".6"/>
+
+      <!-- Les fenêtres, lucarnes et ferronneries sont injectées ici -->
+      <g id="wins"></g>
+
+      <!-- Rez-de-chaussée : pierre à refends -->
+      <rect x="46" y="623" width="508" height="121" fill="#DFD4BF"/>
+      <g stroke="#C6B79C" stroke-width="1.4" opacity=".8">
+        <line x1="46" y1="647" x2="554" y2="647"/>
+        <line x1="46" y1="671" x2="554" y2="671"/>
+        <line x1="46" y1="695" x2="554" y2="695"/>
+        <line x1="46" y1="719" x2="554" y2="719"/>
+      </g>
+
+      <!-- Porte cochère -->
+      <path d="M252 744 L252 690 A48 48 0 0 1 348 690 L348 744 Z" fill="url(#gDoor)"/>
+      <path d="M252 690 A48 48 0 0 1 348 690" fill="none" stroke="#E6DDCB" stroke-width="7"/>
+      <!-- imposte éclairée -->
+      <path d="M262 690 A38 38 0 0 1 338 690 Z" fill="url(#gLit)" opacity=".92" filter="url(#glow)"/>
+      <line x1="300" y1="652" x2="300" y2="690" stroke="#33231A" stroke-width="2"/>
+      <!-- vantaux -->
+      <line x1="300" y1="690" x2="300" y2="744" stroke="#241811" stroke-width="2.5"/>
+      <g fill="none" stroke="#5C4230" stroke-width="1.6" opacity=".8">
+        <rect x="263" y="700" width="28" height="34" rx="2"/>
+        <rect x="309" y="700" width="28" height="34" rx="2"/>
+      </g>
+      <circle cx="290" cy="717" r="3" fill="#C08D3E"/>
+      <circle cx="310" cy="717" r="3" fill="#C08D3E"/>
+      <!-- halo au sol -->
+      <ellipse cx="300" cy="752" rx="86" ry="16" fill="#D19A22" opacity=".26" filter="url(#soft)"/>
+
+      <!-- Vitrines / fenêtres du rez -->
+      <g>
+        <rect x="106" y="664" width="76" height="80" rx="3" fill="#3C4A63"/>
+        <rect x="106" y="664" width="76" height="80" rx="3" fill="none" stroke="#E6DDCB" stroke-width="5"/>
+        <rect x="418" y="664" width="76" height="80" rx="3" fill="#3C4A63"/>
+        <rect x="418" y="664" width="76" height="80" rx="3" fill="none" stroke="#E6DDCB" stroke-width="5"/>
+      </g>
+      <!-- plaque du cabinet + lanterne -->
+      <rect x="366" y="672" width="42" height="26" rx="2" fill="#070032"/>
+      <rect x="370" y="678" width="34" height="3" rx="1.5" fill="#C18C16" opacity=".9"/>
+      <rect x="370" y="685" width="24" height="3" rx="1.5" fill="#fff" opacity=".55"/>
+      <g>
+        <rect x="228" y="662" width="3" height="16" fill="#4B4437"/>
+        <path d="M222 678 h15 l-3 16 h-9 Z" fill="#C18C16" opacity=".95"/>
+        <circle cx="229.5" cy="686" r="14" fill="#D19A22" opacity=".3" filter="url(#soft)"/>
+      </g>
+
+      <!-- Trottoir -->
+      <rect x="-400" y="744" width="1600" height="360" fill="#8F8579"/>
+      <rect x="-400" y="788" width="1600" height="320" fill="#6F665C"/>
+      <rect x="-400" y="744" width="1600" height="4" fill="#A79C8D"/>
+      <g stroke="#7E7469" stroke-width="1" opacity=".6">
+        <line x1="60" y1="748" x2="60" y2="780"/><line x1="180" y1="748" x2="180" y2="780"/>
+        <line x1="420" y1="748" x2="420" y2="780"/><line x1="540" y1="748" x2="540" y2="780"/>
+      </g>
+
+      <!-- Arbre en silhouette -->
+      <g opacity=".92">
+        <rect x="66" y="690" width="7" height="56" fill="#2F2A3D"/>
+        <circle cx="69" cy="668" r="34" fill="#2F2A3D"/>
+        <circle cx="47" cy="686" r="22" fill="#2F2A3D"/>
+        <circle cx="92" cy="684" r="24" fill="#2F2A3D"/>
+        <circle cx="70" cy="700" r="20" fill="#2F2A3D"/>
+      </g>
+    </svg></div>
+        </div>
+      </div>
+
+      <div class="hero__texte">
+        <p class="sur">Syndic de copropriété en Provence</p>
+        <h1><span class="leger">Le syndic</span> que votre conseil syndical <span class="leger">peut appeler</span> par son nom</h1>
+        <p class="hero__chapeau">Marseille, Toulon, Septèmes-les-Vallons. Indépendant, sans réseau ni franchise. Un trinôme dédié par immeuble, et des comptes que l'on peut lire sans être comptable.</p>
+        <div class="hero__actions">
+          <a class="btn btn--or" href="#devis">Demander un devis</a>
+          <a class="btn btn--creux" href="https://extranet2.ics.fr/V5/connexion-elyott.html" target="_blank" rel="noopener noreferrer">Espace copropriétaire</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────── chiffres ─────────── -->
+  <section class="bande" aria-label="Repères">
+    <div class="enveloppe chiffres">
+      <p class="chiffre"><b>3</b><span>agences en Provence</span></p>
+      <p class="chiffre"><b>100 %</b><span>indépendant</span></p>
+      <p class="chiffre"><b>4</b><span>services internes</span></p>
+      <p class="chiffre"><b>48 h</b><span>pour vous répondre</span></p>
+    </div>
+  </section>
+
+  <!-- ─────────── métiers ─────────── -->
+  <section class="sec" id="metiers">
+    <div class="enveloppe">
+      <h2>Ce que nous faisons</h2>
+      <p class="sec__chapeau">Confiez-nous la gestion de votre immeuble, celle de votre bien locatif, ou sa vente. Souvent les trois.</p>
+
+      <div class="metiers">
+        <article class="metier metier--nuit">
+          <p class="sur">Notre cœur de métier</p>
+          <h3>Syndic de copropriété</h3>
+          <p>Nous administrons votre immeuble au quotidien, avec quatre services internes qui évitent la sous-traitance et les délais.</p>
+          <ul>
+            <li>Juridique — procédures du syndicat, tribunal</li>
+            <li>Contentieux — relance des impayés</li>
+            <li>Sinistres — dégât des eaux, incendie</li>
+            <li>Paye — contrats, bulletins, déclarations</li>
+          </ul>
+          <a class="btn btn--pilule" href="#devis">Demander un devis</a>
+        </article>
+
+        <article class="metier metier--or">
+          <p class="sur">Propriétaires bailleurs</p>
+          <h3>Gestion locative</h3>
+          <p>Nous prenons votre bien en charge, de la recherche du locataire à la déclaration fiscale.</p>
+          <ul>
+            <li>Recherche et sélection du locataire</li>
+            <li>Rédaction du bail et état des lieux</li>
+            <li>Quittancement et encaissement des loyers</li>
+            <li>Aide à la déclaration des revenus fonciers</li>
+          </ul>
+          <a class="btn btn--nuit" href="#agences">Confier mon bien</a>
+        </article>
+
+        <article class="metier metier--pale">
+          <p class="sur">Vendeurs et acquéreurs</p>
+          <h3>Transaction</h3>
+          <p>Nous connaissons les immeubles que nous vendons. C'est plus rare qu'on ne le croit.</p>
+          <ul>
+            <li>Estimation argumentée et gratuite</li>
+            <li>Mandat, diffusion et visites</li>
+            <li>Négociation et suivi jusqu'à la signature</li>
+            <li>Accompagnement chez le notaire</li>
+          </ul>
+          <a class="btn btn--nuit" href="#agences">Estimer mon bien</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── engagements ─────────── -->
+  <section class="sec sec--doux" id="engagements">
+    <div class="enveloppe">
+      <h2>Ce que nous écrivons au contrat</h2>
+      <p class="sec__chapeau">Changer de syndic commence par une lecture attentive du contrat. Voici nos engagements, noir sur blanc — les mêmes questions qu'un conseil syndical avisé doit poser à tout syndic avant de signer.</p>
+
+      <div class="engagements">
+        <div class="engagement"><p>La tenue de l'<b>assemblée générale annuelle</b> est incluse dans les honoraires de base, sans supplément.</p></div>
+        <div class="engagement"><p>La <b>réunion du conseil syndical</b> précédant l'assemblée est incluse, y compris hors heures ouvrables si le conseil le souhaite.</p></div>
+        <div class="engagement"><p>Le conseil syndical participe à l'élaboration de l'<b>ordre du jour</b> et du <b>budget prévisionnel</b>.</p></div>
+        <div class="engagement"><p>La <b>fréquence des visites</b> de la copropriété et leurs modalités sont précisées au contrat.</p></div>
+        <div class="engagement"><p><b>Aucun frais abusif</b> : ni frais de relance avant mise en demeure, ni frais d'ouverture de dossier acquéreur, ni frais de réponse au notaire hors état daté.</p></div>
+        <div class="engagement"><p>Les <b>frais de recouvrement</b> des charges impayées sont imputés au seul copropriétaire débiteur, jamais au syndicat.</p></div>
+      </div>
+
+      <p class="note">Engagements conformes au contrat type de syndic — décret n° 2015-342, loi ALUR.</p>
+    </div>
+  </section>
+
+  <!-- ─────────── l'agence ─────────── -->
+  <section class="sec" id="agence">
+    <div class="enveloppe agence__in">
+      <div class="agence__texte">
+        <p class="sur" style="color:var(--or-fonce);margin-bottom:14px">L'agence</p>
+        <h2>Une entreprise familiale et locale</h2>
+        <p>Le syndic de copropriété est notre cœur de métier. Ni réseau, ni franchise. Notre expérience de terrain nous a permis de développer des méthodes et des outils performants, au service d'une conviction simple : un syndic doit être proche de ses copropriétés.</p>
+        <p>Chaque immeuble est suivi par un trinôme identifié — un gestionnaire, un comptable et une secrétaire — qui travaille en lien direct avec le conseil syndical.</p>
+      </div>
+
+      <div class="agence__cotes">
+        <div class="valeurs">
+          <div class="valeur">
+            <h3>Présence</h3>
+            <p>Votre gestionnaire participe aux réunions du conseil syndical, aux heures ouvrables ou non, et visite périodiquement la copropriété.</p>
+          </div>
+          <div class="valeur">
+            <h3>Méthode</h3>
+            <p>Registre des délibérations et feuilles de présence tenus ensemble, comptes rendus diffusés, comptes contrôlés chaque trimestre avec la commission finance.</p>
+          </div>
+          <div class="valeur">
+            <h3>Transparence</h3>
+            <p>Toutes nos rémunérations sont précisées au contrat. État des factures, grand livre et relevé du compte séparé fournis sur simple demande.</p>
+          </div>
+          <div class="valeur">
+            <h3>Qualité</h3>
+            <p>Devis, contrats et marchés négociés en concertation avec le conseil syndical. Aucune facture payée sans son accord.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── devis ─────────── -->
+  <section class="sec sec--or" id="devis">
+    <div class="enveloppe devis__in">
+      <div class="devis__mot">
+        <h2>Demandez votre devis gratuit</h2>
+        <p style="font-size:17px;line-height:1.6;color:var(--gris);max-width:40ch">Renseignez votre copropriété en quelques champs. Nous revenons vers vous sous 48 heures ouvrées avec une proposition chiffrée et le détail de nos prestations.</p>
+      </div>
+
+      <div class="devis__form">
+        <form class="form" id="formDevis" novalidate>
+          <div class="champ champ--large">
+            <label for="copro">Nom de la copropriété</label>
+            <input id="copro" name="copro" type="text" autocomplete="organization" required>
+          </div>
+          <div class="champ">
+            <label for="lots">Nombre de lots</label>
+            <input id="lots" name="lots" type="number" min="1" inputmode="numeric" required>
+          </div>
+          <div class="champ">
+            <label for="qui">Vous êtes</label>
+            <select id="qui" name="qui" required>
+              <option value="">Choisir…</option>
+              <option>Président du conseil syndical</option>
+              <option>Membre du conseil syndical</option>
+              <option>Copropriétaire</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="nom">Nom et prénom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required>
+          </div>
+          <div class="champ">
+            <label for="mail">Email</label>
+            <input id="mail" name="mail" type="email" autocomplete="email" required>
+          </div>
+          <div class="champ champ--large">
+            <label for="msg">Votre message (facultatif)</label>
+            <textarea id="msg" name="msg" rows="3"></textarea>
+          </div>
+          <button class="btn btn--nuit" type="submit">Envoyer ma demande</button>
+          <p class="form__mention">Les informations saisies servent uniquement à établir votre devis et à vous répondre.</p>
+          <p class="form__etat" id="etatForm" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── agences ─────────── -->
+  <section class="sec" id="agences">
+    <div class="enveloppe">
+      <h2 style="margin-bottom:26px">Trois agences, une équipe</h2>
+
+      <div class="agences">
+        <article class="agence-c">
+          <div class="agence-c__barre"></div>
+          <div class="agence-c__corps">
+            <h3>Marseille</h3>
+            <p>33, rue des Électriciens<br>13012 Marseille</p>
+            <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.3045560,5.4171544" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
+          </div>
+        </article>
+
+        <article class="agence-c">
+          <div class="agence-c__barre"></div>
+          <div class="agence-c__corps">
+            <h3>Toulon</h3>
+            <p>8, rue Peiresc<br>83000 Toulon</p>
+            <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.1267666,5.9286398" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
+          </div>
+        </article>
+
+        <article class="agence-c">
+          <div class="agence-c__barre"></div>
+          <div class="agence-c__corps">
+            <h3>Septèmes-les-Vallons</h3>
+            <p>Le Pré de l'Aube, chemin du Four à Chaux<br>13240 Septèmes-les-Vallons</p>
+            <p><a href="tel:+33970510507">09 70 51 05 07</a></p>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.4074077,5.3695954" target="_blank" rel="noopener noreferrer">Voir l'itinéraire</a>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:24px;font-size:16px;color:var(--gris)">Par courriel : <a href="mailto:agence@patrimoineetsyndic.fr" style="font-weight:600">agence@patrimoineetsyndic.fr</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pied">
+  <div class="enveloppe">
+    <div class="pied__grille">
+      <div class="pied__col pied__col--ident">
+        <img src="data:image/png;base64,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" alt="Patrimoine &amp; Syndic, by D&amp;D">
+        <p class="pied__intro">Le syndic de copropriété local et indépendant. Marseille, Toulon et Septèmes-les-Vallons.</p>
+      </div>
+      <div class="pied__col">
+        <p class="sur">Le site</p>
+        <nav aria-label="Pied de page, le site">
+          <a href="#metiers">Nos métiers</a>
+          <a href="#engagements">Nos engagements</a>
+          <a href="#agence">L'agence</a>
+          <a href="#devis">Demander un devis</a>
+        </nav>
+      </div>
+      <div class="pied__col">
+        <p class="sur">Nous joindre</p>
+        <nav aria-label="Pied de page, nous joindre">
+          <a href="tel:+33970510507">09 70 51 05 07</a>
+          <a href="mailto:agence@patrimoineetsyndic.fr">agence@patrimoineetsyndic.fr</a>
+          <a href="https://extranet2.ics.fr/V5/connexion-elyott.html" target="_blank" rel="noopener noreferrer">Espace copropriétaire</a>
+        </nav>
+      </div>
+      <div class="pied__col">
+        <p class="sur">Informations légales</p>
+        <nav aria-label="Pied de page, informations légales">
+          <a href="#mentions">Mentions légales</a>
+          <a href="#garanties">Garanties professionnelles</a>
+          <a href="#confidentialite">Politique de confidentialité</a>
+          <a href="#cookies">Gérer les cookies</a>
+        </nav>
+      </div>
+    </div>
+    <p class="pied__bas">© <span id="annee">2026</span> Patrimoine &amp; Syndic — Tous droits réservés</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock">
+  <a class="btn btn--or" href="#devis">Devis gratuit</a>
+  <a class="btn btn--nuit" href="tel:+33970510507">Nous appeler</a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ── menu mobile ── */
+  var burger = document.getElementById('burger');
+  var tiroir = document.getElementById('tiroir');
+  if (burger && tiroir) {
+    burger.addEventListener('click', function(){
+      var ouvert = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-expanded', String(!ouvert));
+      burger.setAttribute('aria-label', ouvert ? 'Ouvrir le menu' : 'Fermer le menu');
+      tiroir.classList.toggle('ouvert', !ouvert);
+    });
+    tiroir.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        burger.setAttribute('aria-expanded', 'false');
+        burger.setAttribute('aria-label', 'Ouvrir le menu');
+        tiroir.classList.remove('ouvert');
+      }
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && tiroir.classList.contains('ouvert')) {
+        burger.setAttribute('aria-expanded', 'false');
+        tiroir.classList.remove('ouvert');
+        burger.focus();
+      }
+    });
+  }
+
+  /* ── la façade : croisées, lucarnes et ferronneries ── */
+  (function(){
+    var g = document.getElementById('wins');
+    if (!g) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(tag, attrs){
+      var n = document.createElementNS(NS, tag);
+      for (var k in attrs) n.setAttribute(k, attrs[k]);
+      return n;
+    }
+    function garde(x, y, w, h){
+      var r = el('g', {});
+      r.appendChild(el('rect', {x:x, y:y+h-2, width:w, height:2.5, fill:'#2E2A33'}));
+      r.appendChild(el('rect', {x:x, y:y, width:w, height:2.5, fill:'#2E2A33'}));
+      r.appendChild(el('rect', {x:x, y:y+h/2-1, width:w, height:1.6, fill:'#2E2A33', opacity:.85}));
+      for (var bx = x + 3; bx < x + w - 2; bx += 7){
+        r.appendChild(el('rect', {x:bx, y:y, width:1.7, height:h, fill:'#2E2A33', opacity:.92}));
+      }
+      return r;
+    }
+    var vitres = [];
+    function croisee(cx, top, w, h){
+      var x = cx - w/2, grp = el('g', {});
+      grp.appendChild(el('rect', {x:x-5, y:top-6, width:w+10, height:h+9, rx:3, fill:'#F2EADC'}));
+      grp.appendChild(el('rect', {x:x-8, y:top-9, width:w+16, height:5, rx:2, fill:'#E7DDC9'}));
+      grp.appendChild(el('rect', {x:cx-5, y:top-13, width:10, height:8, rx:2, fill:'#E7DDC9'}));
+      var v = el('rect', {x:x, y:top, width:w, height:h, rx:2, 'class':'win'});
+      grp.appendChild(v); vitres.push(v);
+      grp.appendChild(el('path', {'class':'mullion',
+        d:'M'+cx+' '+top+' V'+(top+h)+' M'+x+' '+(top+h*0.33)+' H'+(x+w)+' M'+x+' '+(top+h*0.66)+' H'+(x+w)}));
+      grp.appendChild(el('rect', {x:x-6, y:top+h, width:w+12, height:4, rx:1.5, fill:'#DCD1BB'}));
+      grp.appendChild(garde(x-6, top + h*0.46, w+12, h*0.5));
+      return grp;
+    }
+    var travees = [117, 208.5, 300, 391.5, 483];
+    [{top:196,h:74},{top:306,h:80},{top:416,h:78},{top:526,h:76}].forEach(function(f){
+      travees.forEach(function(cx){ g.appendChild(croisee(cx, f.top, 52, f.h)); });
+    });
+    [208.5, 300, 391.5].forEach(function(cx){
+      var lu = el('g', {});
+      lu.appendChild(el('path', {d:'M'+(cx-30)+' 152 L'+(cx-24)+' 96 L'+(cx+24)+' 96 L'+(cx+30)+' 152 Z', fill:'#5A5D74'}));
+      lu.appendChild(el('path', {d:'M'+(cx-27)+' 98 L'+cx+' 84 L'+(cx+27)+' 98 Z', fill:'#484B60'}));
+      var v = el('rect', {x:cx-16, y:106, width:32, height:42, rx:2, 'class':'win'});
+      lu.appendChild(v); vitres.push(v);
+      lu.appendChild(el('path', {'class':'mullion', d:'M'+cx+' 106 V148 M'+(cx-16)+' 127 H'+(cx+16)}));
+      lu.appendChild(el('rect', {x:cx-19, y:148, width:38, height:3.5, rx:1, fill:'#6E7188'}));
+      g.appendChild(lu);
+    });
+
+    [0,2,3,6,9,10,12,13,16,17,19,20,21,22].forEach(function(i){
+      if (vitres[i]) vitres[i].classList.add('lit');
+    });
+
+    /* une fenêtre survolée ou touchée s'allume et le reste */
+    vitres.forEach(function(v){
+      var allumer = function(){ v.classList.add('lit'); };
+      v.addEventListener('mouseenter', allumer);
+      v.addEventListener('touchstart', allumer, {passive:true});
+    });
+  })();
+
+  /* ── lien de menu actif ── */
+  (function(){
+    var liens = [].slice.call(document.querySelectorAll('.tete__nav a[href^="#"]'));
+    var cibles = liens.map(function(a){ return document.querySelector(a.getAttribute('href')); })
+                      .filter(Boolean);
+    if (!cibles.length || !('IntersectionObserver' in window)) return;
+    var veille = new IntersectionObserver(function(entrees){
+      entrees.forEach(function(e){
+        if (!e.isIntersecting) return;
+        liens.forEach(function(a){
+          a.classList.toggle('actif', a.getAttribute('href') === '#' + e.target.id);
+        });
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    cibles.forEach(function(c){ veille.observe(c); });
+  })();
+
+  /* ── barre collante : visible une fois le hero passé ── */
+  (function(){
+    var dock = document.getElementById('dock');
+    var hero = document.getElementById('haut');
+    var pied = document.querySelector('.pied');
+    if (!dock || !hero || !('IntersectionObserver' in window)) return;
+    var passeHero = false, surPied = false;
+    function maj(){ dock.classList.toggle('vu', passeHero && !surPied); }
+    new IntersectionObserver(function(es){
+      es.forEach(function(e){ passeHero = !e.isIntersecting; maj(); });
+    }, {rootMargin:'-70% 0px 0px 0px'}).observe(hero);
+    if (pied) new IntersectionObserver(function(es){
+      es.forEach(function(e){ surPied = e.isIntersecting; maj(); });
+    }, {threshold:.12}).observe(pied);
+  })();
+
+  /* ── formulaire : contrôle et accusé de réception ── */
+  (function(){
+    var f = document.getElementById('formDevis');
+    var etat = document.getElementById('etatForm');
+    if (!f || !etat) return;
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var manque = [].slice.call(f.querySelectorAll('[required]'))
+                     .filter(function(c){ return !c.value.trim(); });
+      if (manque.length) {
+        etat.textContent = 'Merci de compléter les champs obligatoires.';
+        etat.classList.add('vu');
+        manque[0].focus();
+        return;
+      }
+      etat.textContent = 'Demande enregistrée. Dans la version en ligne, elle part vers l’agence et vous recevez une réponse sous 48 heures ouvrées.';
+      etat.classList.add('vu');
+      f.reset();
+    });
+  })();
+
+  /* ── liens de démonstration ── */
+  (function(){
+    var mots = {
+      '#mentions': 'Les mentions légales sont une page à part sur le site en ligne.',
+      '#garanties': 'Les garanties professionnelles sont une page à part sur le site en ligne.',
+      '#confidentialite': 'La politique de confidentialité est une page à part sur le site en ligne.',
+      '#cookies': 'Le panneau de gestion des cookies s’ouvrira ici sur le site en ligne.'
+    };
+    document.addEventListener('click', function(e){
+      var a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      var m = mots[a.getAttribute('href')];
+      if (!m) return;
+      e.preventDefault();
+      var bulle = document.createElement('p');
+      bulle.textContent = m;
+      bulle.setAttribute('role', 'status');
+      bulle.style.cssText = 'position:fixed;left:50%;bottom:88px;transform:translateX(-50%);' +
+        'max-width:min(92vw,420px);margin:0;background:#0A0A2E;color:#fff;padding:13px 18px;' +
+        'border-radius:12px;font-size:14.5px;line-height:1.45;z-index:60;' +
+        'box-shadow:0 18px 44px -16px rgba(10,10,46,.6)';
+      document.body.appendChild(bulle);
+      setTimeout(function(){ bulle.remove(); }, 3600);
+    });
+  })();
+
+  document.getElementById('annee').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
